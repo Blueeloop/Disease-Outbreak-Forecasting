@@ -1,0 +1,25 @@
+{
+  "disease": "Lassa fever",
+  "geography": "Nigeria (national) with state breakdown",
+  "weeks_observed": 260,
+  "date_range": {
+    "start": "2021-01-04",
+    "end": "2025-12-22"
+  },
+  "holdout": {
+    "horizon_weeks": 8,
+    "sarima_mae": 4.006776137873281,
+    "seasonal_naive_mae": 5.75,
+    "forecast_next_8_weeks_total": 155.2,
+    "forecast_next_8_weeks_avg": 19.4
+  },
+  "rt": {
+    "latest_rt_proxy": 1.46,
+    "method": "ratio proxy: cases_t / mean(cases_{t-7..t-1}) with 3-week smoothing (illustrative, not EpiEstim)"
+  },
+  "notes": [
+    "Data is simulated in an NCDC-sitrep style for demonstration; pipeline is transferable to NCDC weekly sitrep extracts.",
+    "Zero-inflation and dry-season seasonality are present; last week reflects a reporting-delay artifact.",
+    "Rt is a simple ratio proxy (not a full EpiEstim reproduction-number estimate)."
+  ]
+}
