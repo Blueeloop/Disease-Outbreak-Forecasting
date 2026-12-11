@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/lassa_w46_sample.pdf
+data/_p1.txt
