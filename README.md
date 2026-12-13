@@ -65,7 +65,3 @@ py -3 src/analyze_outbreak.py
 - SARIMA captures seasonality but not mechanistic transmission, interventions, or reporting backfill.
 - Rt is a simple ratio proxy (cases / mean of prior 7 weeks, smoothed), not a full Bayesian/EpiEstim reproduction-number estimate.
 - Real NCDC sitreps may contain case-definition changes, revisions, and reporting delays that require careful reconciliation.
-
-## Author
-
-**Ajayi Ayomide Samuel**
